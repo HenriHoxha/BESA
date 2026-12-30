@@ -21,6 +21,7 @@ AI Workflow
 - **Gemini:** Early planning, architecture, and preparing structured tasks/specs.
 - **Claude:** Primary implementation and problem-solving in Unreal Engine 5.9.
 - **ChatGPT:** Tested at the start, dropped due to poor UE 5.9 compatibility.
+- **ElevenLabs:** Generating audio, sound effects, and voiceover scripts.
 
 *(This list will be updated as we add art, audio, or in-game AI tools.)*
 
